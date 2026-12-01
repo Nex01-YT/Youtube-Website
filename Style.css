@@ -4,27 +4,31 @@ body {
         font-size:  25px;
         font-family:"Finger Paint", sans-serif;
         outline-color: aliceblue;
-        background-color: #1a1a3a
+        background-color: #0f0e0f
         
         
     
     }
-
+.webBottom{
+    
+    background-color: #250e38
+}
 header
 {
-    background-color: #170f1b
+    background-color: #0f0e0f
     
 }
 
 .question
 {
    text-align: left; 
+    background-color: #250e38
     
 }
 
 .navButton
 {
-    background-color: #120f1b
+    background-color: #250e38
     
 }
 
@@ -33,3 +37,13 @@ a
     
     color: #7144ff
 }
+
+.webBottom{
+    
+    background-color: #250e38
+}
+footer{
+     background-color: #250e38
+    
+}
+
