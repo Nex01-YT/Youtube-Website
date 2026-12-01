@@ -3,8 +3,27 @@ body {
         text-align: center;
         font-size:  25px;
         font-family:"Finger Paint", sans-serif;
+        outline-color: aliceblue;
         background-color: #1a1a3a
         
         
     
     }
+
+header
+{
+    background-color: #170f1b
+    
+}
+
+.question
+{
+   text-align: left; 
+    
+}
+
+.navButton
+{
+    background-color: #170f1b
+    
+}
