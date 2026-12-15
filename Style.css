@@ -1,28 +1,30 @@
 body {
-        color: #6900ff;
+        color: #c0addc;
         text-align: center;
         font-size:  25px;
         font-family:"Finger Paint", sans-serif;
         outline-color: aliceblue;
-        background-color: #0f0e0f
+        background-color: #0f0e0f;
         
         
     
     }
 .webBottom{
     
-    background-color: #29262b
+    background-color: #29262b;
 }
 header
 {
-    background-color: #0f0e0f
+    background-color: #0f0e0f;
     
 }
 
 .question
 {
    text-align: left; 
-    background-color: #29262b
+    background-color: #29262b;
+    border-style: solid;
+    max-width: 200;
     
 }
 
@@ -35,15 +37,15 @@ header
 a
 {
     
-    color: #7144ff
+    color: #7144ff;
 }
 
 .webBottom{
     
-    background-color: #29262b
+    background-color: #29262b;
 }
 footer{
-     background-color: #29262b
+     background-color: #29262b;
     
 }
 
