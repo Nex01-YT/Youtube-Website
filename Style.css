@@ -28,20 +28,20 @@ header
     padding: 25px;
     margin: 5px;
     
-}
+ }
+@media (max-width: 460px){
+    .navButton
+    {
+        background-color: #29262b;
+        padding: 25px;
+        margin: 15px;
 
-.navButton
-{
-    background-color: #29262b;
-    padding: 25px;
-    margin: 15px;
-    
-    @media (max-width: 460px){
-        
-        
-         display:block;
-    }
-       
+
+
+
+             display:block;
+        }
+
     
     
 }
