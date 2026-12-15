@@ -23,14 +23,26 @@ header
 {
    text-align: left; 
     background-color: #29262b;
-    border-style: solid;
-    max-width: 200;
+    width: 240px;
+    max-width: 240;
+    padding: 25px;
+    margin: 5px;
     
 }
 
 .navButton
 {
-    background-color: #29262b
+    background-color: #29262b;
+    padding: 25px;
+    margin: 15px;
+    
+    @media (max-width: 460px){
+        
+        
+         display:block;
+    }
+       
+    
     
 }
 
